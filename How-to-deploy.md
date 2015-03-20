@@ -18,8 +18,14 @@ In order to publish jars, add your credentials in '~/.sbt/0.13/credentials.sbt`:
 ```scala
 credentials += Credentials(
  "clojars",
- "10.0.25.226",
+ "scalajars.org",
  "login",
  "pwd"
 )
 ```
+
+To sign your jars, follow those instructions: http://www.scala-sbt.org/sbt-pgp/usage.html.
+Once you have your key pair, export your public key:
+`gpg --armor --export <your key name>`
+
+Then, paste it to your scalajars profile.
