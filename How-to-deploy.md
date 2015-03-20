@@ -29,4 +29,4 @@ Once you have your key pair, export your public key:
 
 Then, paste it to your scalajars profile.
 
-Now, your able to publish artifacts using the command `publishedSigned` in the sbt shell.
+Now, you are able to publish artifacts using the command `publishedSigned` in the sbt shell.
