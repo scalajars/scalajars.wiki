@@ -15,7 +15,7 @@ publishTo := Some("scalajars" at "http://scalajars.org/repo")
 In order to publish jars, add your credentials in '~/.sbt/0.13/credentials.sbt`:
 ```scala
 credentials += Credentials(
- "clojars",
+ "scalajars",
  "scalajars.org",
  "login",
  "pwd"
