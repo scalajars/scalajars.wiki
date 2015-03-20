@@ -19,7 +19,7 @@ In order to publish jars, add your credentials in '~/.sbt/0.13/credentials.sbt`:
 credentials += Credentials(
  "clojars",
  "10.0.25.226",
- "sre",
- "poihon"
+ "login",
+ "pwd"
 )
 ```
