@@ -1,6 +1,6 @@
 # Deploying to scalajars.org
 
-Firstly, add sbt [sbt-pgp](https://github.com/sbt/sbt-pgp) plugin:
+Firstly, add sbt [sbt-pgp](https://github.com/sbt/sbt-pgp) plugin to `project/plugins.sbt`:
 
 ```scala
 addSbtPlugin("com.jsereth" % "sbt-pgp" % "1.0.0")
@@ -9,8 +9,6 @@ addSbtPlugin("com.jsereth" % "sbt-pgp" % "1.0.0")
 Then, in your `build.sbt`:
 
 ```scala
-organization := "org.scalajars"
-
 publishTo := Some("scalajars" at "http://scalajars.org/repo")
 ```
 
@@ -25,7 +23,10 @@ credentials += Credentials(
 ```
 
 To sign your jars, follow those instructions: http://www.scala-sbt.org/sbt-pgp/usage.html.
+
 Once you have your key pair, export your public key:
 `gpg --armor --export <your key name>`
 
 Then, paste it to your scalajars profile.
+
+Now, your able to publish artifacts using the command `publishedSigned` in the sbt shell.
