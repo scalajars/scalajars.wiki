@@ -3,7 +3,7 @@
 Firstly, add sbt [sbt-pgp](https://github.com/sbt/sbt-pgp) plugin to `project/plugins.sbt`:
 
 ```scala
-addSbtPlugin("com.jsereth" % "sbt-pgp" % "1.0.0")
+addSbtPlugin("com.jsuereth" % "sbt-pgp" % "1.0.0")
 ```
 
 Then, in your `build.sbt`:
